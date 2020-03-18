@@ -1,7 +1,7 @@
 # QingStor 对象存储 JavaScript SDK
 
-- [安装](./install.md)
-- [配置](./config.md)
+- [安装](./install)
+- [配置](./config)
 - [请求返回格式说明](#请求返回格式说明)
 - [SDK 完整功能列表以及参数说明](./api_specification.md)
 - [SDK 使用示例列表](./examples/index.md)
